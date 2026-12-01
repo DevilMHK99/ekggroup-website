@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="styles.css?v=70">
+<link rel="stylesheet" href="styles.css?v=71">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.hero .eyebrow,.hero h1,.hero .sub,.hero .actions,.hero .ticker,.hero .hmedia{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
@@ -391,36 +391,42 @@
 </section>
 
 <!-- ===================== PRESS ===================== -->
-<section id="press" class="press-band">
+<section id="press" class="band-2 pressx">
   <div class="wrap">
-    <div class="presshead reveal">
-      <div style="max-width:58ch">
+    <div class="pxgrid">
+      <div class="pxhead reveal">
         <span class="eyebrow">Coverage</span>
         <h2 class="title">In the press.</h2>
         <hr class="accent">
-        <p class="lead">Selected coverage of the group and its current program.</p>
+        <p class="lead">Selected coverage of the group and its assets.</p>
       </div>
-      <span class="draghint pdh" aria-hidden="true">Drag <span class="dh-arr">&rarr;</span></span>
-    </div>
-    <div class="pressrail reveal d1" id="pressrail" tabindex="0" aria-label="Press coverage. Drag or scroll horizontally.">
-      <a class="presscard" href="https://www.multihousingnews.com/manhattan-rental-building-lands-72m-refi/" target="_blank" rel="noopener">
-        <div class="plogo plogo-tall"><img src="assets/brand/press/multi-housing-news.png" alt="Multi-Housing News" loading="lazy"></div>
-        <h3>Manhattan rental building lands $72M refi</h3>
-        <p>Olympia House&rsquo;s $72 million Fannie Mae refinancing, anchor of the group&rsquo;s United States residential portfolio.</p>
-        <span class="pread">Read the article <span class="arr">&#8599;</span></span>
-      </a>
-      <a class="presscard" href="https://www.timesunion.com/business/article/kenwood-owners-propose-2-8-billion-tech-campus-22289589.php" target="_blank" rel="noopener">
-        <div class="plogo"><img src="assets/brand/press/times-union.svg" alt="Times Union" loading="lazy"></div>
-        <h3>Kenwood owners propose $2.8 billion tech campus</h3>
-        <p>The full-buildout vision for the group&rsquo;s master-planned campus in New York&rsquo;s Capital Region.</p>
-        <span class="pread">Read the article <span class="arr">&#8599;</span></span>
-      </a>
-      <a class="presscard" href="https://www.behancommunications.com/" target="_blank" rel="noopener">
-        <div class="plogo plogo-tall"><img src="assets/brand/press/behan-communications.png" alt="Behan Communications" loading="lazy"></div>
-        <h3>Press enquiries</h3>
-        <p>Media enquiries for the group and its projects are handled by Behan Communications, our strategic communications partner.</p>
-        <span class="pread">Visit Behan Communications <span class="arr">&#8599;</span></span>
-      </a>
+      <div class="pxlist reveal d1">
+        <a class="pxrow" href="https://www.multihousingnews.com/manhattan-rental-building-lands-72m-refi/" target="_blank" rel="noopener">
+          <span class="pxo">Multi-Housing News</span>
+          <span class="pxh">Manhattan rental building lands $72M refi</span>
+          <span class="pxs">Olympia House</span>
+          <span class="pxa" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="pxrow" href="https://www.timesunion.com/business/article/kenwood-owners-propose-2-8-billion-tech-campus-22289589.php" target="_blank" rel="noopener">
+          <span class="pxo">Times Union</span>
+          <span class="pxh">Kenwood owners propose $2.8 billion tech campus</span>
+          <span class="pxs">Kenwood Commons</span>
+          <span class="pxa" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="pxrow" href="https://www.globest.com/2019/05/10/pgim-provides-72m-loan-for-turtle-bay-multifamily-housing" target="_blank" rel="noopener">
+          <span class="pxo">GlobeSt</span>
+          <span class="pxh">PGIM provides $72M loan for Turtle Bay multifamily housing</span>
+          <span class="pxs">Olympia House</span>
+          <span class="pxa" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="pxrow" href="https://rebusinessonline.com/pgim-provides-72m-fannie-mae-loan-for-refinancing-of-manhattan-apartments/" target="_blank" rel="noopener">
+          <span class="pxo">REBusiness Online</span>
+          <span class="pxh">PGIM provides $72M Fannie Mae loan for refinancing of Manhattan apartments</span>
+          <span class="pxs">Olympia House</span>
+          <span class="pxa" aria-hidden="true">&#8599;</span>
+        </a>
+        <p class="pxnote">Press enquiries are handled by <a href="https://www.behancommunications.com/" target="_blank" rel="noopener">Behan Communications</a>.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -506,7 +512,7 @@
   </div>
 </footer>
 
-<script src="motion.js?v=70"></script>
+<script src="motion.js?v=71"></script>
 <script>
 const nav=document.getElementById('nav');
 const onNav=()=>nav.classList.toggle('scrolled',window.scrollY>40);
