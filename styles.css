@@ -753,6 +753,13 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:clamp(60px,8vh,
   .hmedia{min-height:300px}
   .col-media .stack2{left:-8px;bottom:-18px}
 }
+/* ---------- Development: text-only project bar ---------- */
+.devcard.devbar{grid-column:1/-1;min-height:0;justify-content:center;background:linear-gradient(160deg,#FFFFFF,var(--card-2));border-left:2px solid var(--blue)}
+.devbar .barinner{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr) auto;gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(26px,2.8vw,40px)}
+.devbar .loc{margin-bottom:10px}
+.devbar p{margin-top:0;max-width:54ch}
+.devbar .metaline{margin-top:0;padding-top:0;border-top:0;flex-wrap:nowrap;gap:clamp(20px,2.6vw,36px)}
+@media(max-width:1020px){.devbar .barinner{grid-template-columns:1fr;gap:16px}.devbar .metaline{padding-top:18px;border-top:1px solid var(--line-2);flex-wrap:wrap}}
 /* ---------- Development partners ---------- */
 .dpartners{background:var(--paper)}
 .dpgrid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:clamp(40px,6vh,72px)}
