@@ -163,7 +163,7 @@ nav.top.scrolled{
 .hero .eyebrow{color:var(--mute)}
 .hero .eyebrow::before{background:var(--blue-lift)}
 .hero h1{
-  font-size:clamp(32px,4vw,56px);line-height:1.02;letter-spacing:-.038em;max-width:17ch;font-weight:700;
+  font-size:clamp(29px,3.3vw,46px);line-height:1.07;letter-spacing:-.034em;max-width:22ch;font-weight:700;
 }
 .hero h1 .hl{color:var(--blue)}
 .hero .sub{
